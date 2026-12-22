@@ -3,10 +3,10 @@
     "version": "1.0.0",
     "description": "Lambda Powertools",
     "dependencies": {
-        "@aws-lambda-powertools/commons": "^2.36.0",
-        "@aws-lambda-powertools/logger": "^2.36.0",
-        "@aws-lambda-powertools/metrics": "^2.36.0",
-        "@aws-lambda-powertools/tracer": "^2.36.0",
+        "@aws-lambda-powertools/commons": "^2.37.0",
+        "@aws-lambda-powertools/logger": "^2.37.0",
+        "@aws-lambda-powertools/metrics": "^2.37.0",
+        "@aws-lambda-powertools/tracer": "^2.37.0",
         "@middy/core": "^4.7.0",
         "luxon": "^3.7.2"
     }
